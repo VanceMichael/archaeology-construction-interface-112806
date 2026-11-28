@@ -1,0 +1,9 @@
+{
+  "contract": "GC9",
+  "idleFenPerHour": 4600,
+  "eligibleCause": "authority-hold",
+  "blackoutDates": [
+    "2026-12-20"
+  ],
+  "limit": "本地 Asia/Shanghai。已进场设备的唯一实际去向决定待工能计到何时。按每台设备一账期的合格分钟汇总后向下取整到分。"
+}

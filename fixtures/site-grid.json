@@ -1,0 +1,64 @@
+{
+  "grid": "B7",
+  "cells": [
+    "A1",
+    "A2",
+    "A3",
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "work": [
+    {
+      "id": "W1",
+      "workCells": [
+        "A2"
+      ],
+      "route": [
+        "A1",
+        "A2"
+      ],
+      "machine": "EQ1",
+      "contract": "GC9"
+    },
+    {
+      "id": "W2",
+      "workCells": [
+        "B2"
+      ],
+      "route": [
+        "A1",
+        "B1",
+        "B2"
+      ],
+      "machine": "EQ2",
+      "contract": "GC9"
+    },
+    {
+      "id": "W3",
+      "workCells": [
+        "B3"
+      ],
+      "route": [
+        "B1",
+        "B2",
+        "B3"
+      ],
+      "machine": "EQ1",
+      "contract": "GC9"
+    }
+  ],
+  "proposals": [
+    {
+      "work": "W2",
+      "cells": [
+        "B2"
+      ],
+      "route": [
+        "B3",
+        "B2"
+      ],
+      "ref": "ALT6"
+    }
+  ]
+}
