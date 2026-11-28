@@ -32,6 +32,32 @@
         ]
       ],
       "notes": "现场设备状态按真实事实补录，不代替建设方发新的范围确认。"
+    },
+    {
+      "method": "GET",
+      "path": "/site-log/access/ALT6",
+      "request": null,
+      "responses": [
+        [
+          200,
+          {
+            "permit": "ALT6",
+            "crew": "TEAM2",
+            "logged": "entered",
+            "at": "2026-12-17T10:00:00+08:00"
+          }
+        ],
+        [
+          200,
+          {
+            "permit": "ALT6",
+            "crew": "TEAM2",
+            "logged": "exited",
+            "at": "2026-12-17T11:20:00+08:00"
+          }
+        ]
+      ],
+      "notes": "进入/退出指实地动作，只对应持有该现场通行凭据的班组。"
     }
   ]
 }
